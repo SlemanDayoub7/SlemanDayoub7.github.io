@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
@@ -21,11 +21,9 @@
   <meta name="twitter:description" content="Sleman Dayoub portfolio. Mobile apps built with care for a clear user experience.">
   <meta name="twitter:image" content="https://slemandayoub7.github.io/assets/og/og-image.jpg">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect rx=%278%27 width=%2732%27 height=%2732%27 fill=%27%23D7F46A%27/%3E%3Ctext x=%2716%27 y=%2721%27 font-size=%2713%27 text-anchor=%27middle%27 fill=%27%23131209%27 font-family=%27Arial%27 font-weight=%27700%27%3ESD%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -58,7 +56,7 @@
     <section class="hero" id="top">
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow hero-animate">Software engineer · Mobile app developer</p>
+          <p class="eyebrow hero-animate">Software engineer Â· Mobile app developer</p>
           <h1 class="heading-1 hero-heading hero-animate">
             <span>I build mobile apps</span><br>
             <span>people <em>enjoy</em> using</span>
@@ -130,7 +128,7 @@
 
             <div class="project-content">
               <div class="project-top">
-                <p class="caption-3 project-label">Mobile app · Android</p>
+                <p class="caption-3 project-label">Mobile app Â· Android</p>
                 <h3 class="heading-3 project-name">Mero Audio Player</h3>
                 <p class="body-3 project-desc">A local music player designed to give listeners full control over their audio library. It works offline and brings speed, simplicity, and features music lovers care about.</p>
               </div>
@@ -213,7 +211,7 @@
 
             <div class="project-content">
               <div class="project-top">
-                <p class="caption-3 project-label">Mobile app · Android</p>
+                <p class="caption-3 project-label">Mobile app Â· Android</p>
                 <h3 class="heading-3 project-name">Mero Focus</h3>
                 <p class="body-3 project-desc">An offline-first focus companion that brings a Pomodoro timer, a daily planner and study analytics into one calm app. Free, with full Arabic and English support and no subscription.</p>
               </div>
@@ -383,10 +381,16 @@
           <p class="eyebrow">Let's work together</p>
           <h2 class="heading-2 final-title">Have an app idea? Let's build it right.</h2>
           <p class="body-3 final-sub">Tell me what you want to build and I will help you turn it into a clear, easy to use app.</p>
-          <a class="btn btn-primary" href="https://www.linkedin.com/in/sleman-dayoub-6b95a6284/" target="_blank" rel="noopener noreferrer">
-            <span>Message me on LinkedIn</span>
-            <i class="ph ph-arrow-up-right icon-arrow" aria-hidden="true"></i>
-          </a>
+          <div class="final-actions">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/sleman-dayoub-6b95a6284/" target="_blank" rel="noopener noreferrer">
+              <span>Message me on LinkedIn</span>
+              <i class="ph ph-arrow-up-right icon-arrow" aria-hidden="true"></i>
+            </a>
+            <a class="btn btn-ghost" href="assets/docs/sleman-dayoub-cv.pdf" download="Sleman-Dayoub-CV.pdf">
+              <i class="ph ph-download-simple" aria-hidden="true"></i>
+              <span>Download CV</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -410,6 +414,10 @@
           <i class="ph ph-linkedin-logo" aria-hidden="true"></i>
           <span>LinkedIn</span>
         </a>
+        <a class="footer-link" href="assets/docs/sleman-dayoub-cv.pdf" download="Sleman-Dayoub-CV.pdf" aria-label="Download CV">
+          <i class="ph ph-download-simple" aria-hidden="true"></i>
+          <span>CV</span>
+        </a>
         <a class="footer-link" href="#top" aria-label="Back to top">
           <i class="ph ph-arrow-up" aria-hidden="true"></i>
           <span>Back to top</span>
@@ -417,13 +425,13 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p class="caption-5 footer-note">© <span id="year"></span> <span>Sleman Dayoub. All rights reserved.</span></p>
+      <p class="caption-5 footer-note">Â© <span id="year"></span> <span>Sleman Dayoub. All rights reserved.</span></p>
       <p class="caption-5 footer-note">Built with care.</p>
     </div>
   </footer>
 
   <div class="grain" aria-hidden="true"></div>
 
-  <script src="script.js?v=8"></script>
+  <script src="script.js?v=10"></script>
 </body>
 </html>

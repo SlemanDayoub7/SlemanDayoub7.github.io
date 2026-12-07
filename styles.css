@@ -1,4 +1,123 @@
 /* ===========================
+   FONTS (self-hosted)
+   =========================== */
+@font-face {
+  font-family: 'Manrope';
+  src: url("assets/fonts/manrope-latin.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url("assets/fonts/instrument-serif-italic-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ===========================
+   ICONS (Phosphor regular subset: 18 glyphs)
+   =========================== */
+@font-face {
+  font-family: "Phosphor";
+  src: url("assets/fonts/phosphor-subset.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+.ph {
+  font-family: "Phosphor" !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  letter-spacing: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ph.ph-arrow-down:before {
+  content: "\e03e";
+}
+
+.ph.ph-arrow-up:before {
+  content: "\e08e";
+}
+
+.ph.ph-arrow-up-right:before {
+  content: "\e092";
+}
+
+.ph.ph-calendar-check:before {
+  content: "\e712";
+}
+
+.ph.ph-chart-line-up:before {
+  content: "\e156";
+}
+
+.ph.ph-code:before {
+  content: "\e1bc";
+}
+
+.ph.ph-compass-tool:before {
+  content: "\ea0e";
+}
+
+.ph.ph-device-mobile:before {
+  content: "\e1e0";
+}
+
+.ph.ph-download-simple:before {
+  content: "\e20c";
+}
+
+.ph.ph-github-logo:before {
+  content: "\e576";
+}
+
+.ph.ph-images:before {
+  content: "\e836";
+}
+
+.ph.ph-linkedin-logo:before {
+  content: "\e2ee";
+}
+
+.ph.ph-playlist:before {
+  content: "\e6aa";
+}
+
+.ph.ph-plus:before {
+  content: "\e3d4";
+}
+
+.ph.ph-scissors:before {
+  content: "\eae0";
+}
+
+.ph.ph-timer:before {
+  content: "\e492";
+}
+
+.ph.ph-translate:before {
+  content: "\e4a2";
+}
+
+.ph.ph-waveform:before {
+  content: "\e802";
+}
+
+/* ===========================
    TOKENS
    =========================== */
 :root {
@@ -1287,6 +1406,13 @@ main,
   text-wrap: pretty;
 }
 
+.final-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s-200);
+  flex-wrap: wrap;
+}
+
 /* ===========================
    FOOTER
    =========================== */
@@ -1585,6 +1711,16 @@ main,
   .final-cta-inner {
     padding: var(--s-500) var(--s-300);
     border-radius: 22px;
+  }
+
+  .final-actions {
+    flex-direction: column;
+    align-items: stretch;
+    align-self: stretch;
+  }
+
+  .final-actions .btn {
+    justify-content: center;
   }
 
   .footer-inner {

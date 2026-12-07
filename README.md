@@ -4,14 +4,17 @@ Personal portfolio of Sleman Dayoub, a software engineer and mobile app develope
 
 **Live site:** https://slemandayoub7.github.io/
 
-Built as a static site with plain HTML, CSS and JavaScript. The app artwork and screenshots are stored locally in `assets/`.
+Built as a static site with plain HTML, CSS and JavaScript. Everything the page needs is stored locally in `assets/`: app artwork, screenshots, the CV, and self-hosted fonts and icons. No third-party CDN is required.
 
 ## Structure
 
 - `index.html` — page content
-- `styles.css` — layout, theme and responsive styles
+- `styles.css` — font and icon definitions, layout, theme and responsive styles
 - `script.js` — navigation, reveals, interactive galleries and the mouse-reactive background
-- `assets/` — app covers, screenshots, icons and the social preview image
+- `assets/covers` and `assets/shots` — app covers, screenshots and icons
+- `assets/fonts` — Manrope, Instrument Serif and a subset Phosphor icon font
+- `assets/docs` — downloadable CV
+- `assets/og` — social preview image
 
 ## Local preview
 
