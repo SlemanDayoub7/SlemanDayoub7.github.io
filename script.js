@@ -227,18 +227,22 @@
 
     if (!links.length || !sections.length) return;
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const id = '#' + entry.target.id;
-          links.forEach((link) => {
-            link.classList.toggle('is-active', link.getAttribute('href') === id);
-          });
-        }
-      });
-    }, { rootMargin: '-30% 0px -55% 0px', threshold: 0 });
+    function update() {
+      const line = window.scrollY + window.innerHeight * 0.35;
+      let current = null;
 
-    sections.forEach((section) => observer.observe(section));
+      sections.forEach((section) => {
+        if (section.offsetTop <= line) current = section;
+      });
+
+      links.forEach((link) => {
+        link.classList.toggle('is-active', !!current && link.getAttribute('href') === '#' + current.id);
+      });
+    }
+
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
   }
 
   // --------------------------
