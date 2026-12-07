@@ -1298,54 +1298,6 @@ main,
   flex-shrink: 0;
 }
 
-.cf-strip {
-  margin-top: var(--s-500);
-  max-width: 760px;
-  display: flex;
-  align-items: center;
-  gap: var(--s-200);
-  padding: var(--s-200) var(--s-300);
-  background:
-    radial-gradient(120% 180% at 0% 50%, rgba(42, 141, 212, 0.12), transparent 60%),
-    #151514;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 14px;
-  transition: border-color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease);
-}
-
-.cf-strip:hover {
-  border-color: rgba(255, 255, 255, 0.13);
-}
-
-.cf-strip img {
-  width: 26px;
-  height: 26px;
-  display: block;
-  flex-shrink: 0;
-}
-
-.cf-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  min-width: 0;
-}
-
-.cf-label {
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-.cf-detail {
-  font-size: 0.875rem;
-  line-height: 1.45;
-  color: var(--text-muted);
-  text-wrap: pretty;
-}
-
 /* ===========================
    PROCESS
    =========================== */
