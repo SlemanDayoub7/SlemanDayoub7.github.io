@@ -13,6 +13,7 @@ Built as a static site with plain HTML, CSS and JavaScript. Everything the page 
 - `script.js` — navigation, reveals, interactive galleries and the mouse-reactive background
 - `assets/covers` and `assets/shots` — app covers, screenshots and icons
 - `assets/fonts` — Manrope, Instrument Serif and a subset Phosphor icon font
+- `assets/logos` — technology and tool logos used in the skills strip
 - `assets/docs` — downloadable CV
 - `assets/og` — social preview image
 
